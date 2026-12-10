@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://macro-arena-wing-a-t29-sla-uptime-penalty-cos.pages.dev/sitemap.xml
